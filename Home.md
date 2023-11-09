@@ -3,7 +3,7 @@ Hello world!
 
 Welcome to the rubiconcloudnetwork wiki!
 
-
+![](https://github.com/maendeleolab/maendeleolab/blob/main/images/rubitank.jpg)
 
 "The 'rubiconclounetworking' project is designed to perform like a Rubicon. The modular networks we are building with reusable codes can all come together at any point. We can easily ride to the grocery store (our VPC), just as we can climb over hills (networks) with no issues."
 
