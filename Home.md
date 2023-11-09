@@ -6,4 +6,4 @@ VPC, subnets, route tables, Internet gateway, prefix-list and ect... (Non billab
 
 Image coming soon...
 
-
+![](https://github.com/maendeleolab/maendeleolab/blob/main/images/central-tgw-architecture.PNG)
