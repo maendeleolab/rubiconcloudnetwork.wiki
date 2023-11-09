@@ -1,30 +1,20 @@
+Hello world!
 Welcome to the rubiconcloudnetwork wiki!
 
-What am I up to ?
 
-Currently writing reusable Python codes to deploy the networking prerequisites.<br>
-VPC, subnets, route tables, Internet gateway, prefix-list and ect... (Non billable resources)
 
-This is the content of the network_prerequisites folder.<br> 
-These are the required network resources we will need to develop our infrastructure.<br>
-Below is what I have managed to develop so far.<br>
+"The 'rubiconclounetworking' project is designed to perform like a Rubicon. The modular networks we are building with reusable codes can all come together at any point. We can easily ride to the grocery store (our VPC), just as we can climb over hills (networks) with no issues."
 
-Note: This is all subject to change. Make sure you always use "git pull" to get all the updates.<br>
-```
-├── account_profiles.py
-├── delete_resources.py
-├── internet_gateways_api_calls.py
-├── network_access_lists_api_calls.py
-├── prefixlist_template.py
-├── prefixlists_api_calls.py
-├── route_tables_api_calls.py
-├── security_groups_api_calls.py
-├── subnets_api_calls.py
-├── vpcs_api_calls.py
-└── vpcs_profile.py
-```
-The account_profiles.py is pretty slick and allows us to the run the scripts using multiple profiles and accounts.
-The files ending with "_api_calls.py" contain the reusable functions to make api calls specific to the resources.
-The ones ending with "_template.py" are the executable scripts to deploy resources.
+This is a fun project dedicated to build and monitor network infrasctructures/resources in the cloud using Python/Boto3.
+I am doing it all using my strong background in computer networking.
 
-![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
+Tenets:
+"Imagination is what makes the world go around!"
+"Discovery of what can be possible is achieved through experimentation"
+"Security is a must, we build the infrastructure to address segmentation and isolation"
+"Visibility is a must, our network infrastructure must be predictable"
+"Start something new!"
+
+Usage:
+The next pages of this wiki represent the folders structures within the code project.
+
