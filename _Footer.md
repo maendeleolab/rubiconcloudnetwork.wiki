@@ -1,1 +1,1 @@
-"Build with a vision..."
+"Build with a strategic vision..."
