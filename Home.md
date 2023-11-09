@@ -1,12 +1,14 @@
 Welcome to the rubiconcloudnetwork wiki!
 
 What am I up to ?
+
 Currently writing reusable Python codes to deploy the networking prerequisites.<br>
 VPC, subnets, route tables, Internet gateway, prefix-list and ect... (Non billable resources)
 
 This is the content of the network_prerequisites folder.<br> 
 These are the required network resources we will need to develop our infrastructure.<br>
 Below is what I have managed to develop so far.<br>
+
 Note: This is all subject to change. Make sure you always use "git pull" to get all the updates.<br>
 ```
 ├── account_profiles.py
