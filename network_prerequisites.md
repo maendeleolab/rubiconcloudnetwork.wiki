@@ -17,10 +17,18 @@ Note: This is all subject to change. Make sure you always use "git pull" to get 
 ├── security_groups_api_calls.py
 ├── subnets_api_calls.py
 ├── vpcs_api_calls.py
-└── vpcs_profile.py
+└── vpc_template.py
 ```
 The account_profiles.py is pretty slick and allows us to the run the scripts using multiple profiles and accounts.
 The files ending with "_api_calls.py" contain the reusable functions to make api calls specific to the resources.
 The ones ending with "_template.py" are the executable scripts to deploy resources.
+
+Use the following commands to test the scripts.
+```
+# This deploys your VPC, subnets, route tables
+python3 vpc_template.py
+# This deploys prefix-lists
+python3 prefixlist_template.py
+```
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
