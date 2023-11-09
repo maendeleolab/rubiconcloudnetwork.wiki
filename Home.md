@@ -11,12 +11,18 @@ This is a fun project dedicated to build and monitor network infrasctructures/re
 I am doing it all using my strong background in computer networking.
 
 Tenets:
+
 "Imagination is what makes the world go around!"
+
 "Discovery of what can be possible is achieved through experimentation"
+
 "Security is a must, we build the infrastructure to address segmentation and isolation"
+
 "Visibility is a must, our network infrastructure must be predictable"
+
 "Start something new!"
 
 Usage:
+
 The next pages of this wiki represent the folders structures within the code project.
 
