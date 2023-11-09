@@ -1,6 +1,6 @@
 Welcome to the rubiconcloudnetwork wiki!
 
-What am I up to ?
+#What am I up to ?
 
 Currently writing reusable Python codes to deploy the networking prerequisites.<br>
 VPC, subnets, route tables, Internet gateway, prefix-list and ect... (Non billable resources)
