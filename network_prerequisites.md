@@ -25,10 +25,16 @@ The ones ending with "_template.py" are the executable scripts to deploy resourc
 
 Use the following commands to test the scripts.
 ```
-# This deploys your VPC, subnets, route tables
+# From rubiconcloudnetwork folder access the
+# network_prerequisites folder
+cd network_prerequisites 
+# The command deploys your VPC, subnets, route tables
 python3 vpc_template.py
-# This deploys prefix-lists
+# The comamnd deploys prefix-lists
 python3 prefixlist_template.py
+# The command deletes all the resources created
+# with the scripts above
+python3 delete_resources.py
 ```
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
