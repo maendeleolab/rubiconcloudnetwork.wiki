@@ -1,9 +1,26 @@
 Welcome to the rubiconcloudnetwork wiki!
 
-
+What am I up to ?
 Currently writing reusable Python codes to deploy the networking prerequisites. 
 VPC, subnets, route tables, Internet gateway, prefix-list and ect... (Non billable resources)
 
-Image coming soon...
+This is the content of the network_prerequisites folder. These are the required network resources we will need to develop our infrastructure.
+Below is what I have managed to develop so far. 
+Note: This is all subject to change. Make sure you always use "git pull" to get all the updates. 
+├── account_profiles.py
+├── delete_resources.py
+├── internet_gateways_api_calls.py
+├── network_access_lists_api_calls.py
+├── prefixlist_template.py
+├── prefixlists_api_calls.py
+├── route_tables_api_calls.py
+├── security_groups_api_calls.py
+├── subnets_api_calls.py
+├── vpcs_api_calls.py
+└── vpcs_profile.py
 
-![](https://github.com/maendeleolab/maendeleolab/blob/main/images/central-tgw-architecture.PNG)
+The account_profiles.py is pretty slick and allows us to use multiple profiles for any accounts.
+The files ending with _api_calls.py contain the reusable functions to make api calls specific to resources.
+The ones ending with _template.py are the executable scripts to deploy resources.
+
+![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
