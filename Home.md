@@ -7,7 +7,7 @@ Welcome to the rubiconcloudnetwork wiki!
 
 "The 'rubiconclounetworking' project is designed to perform like a Rubicon. The modular networks we are building with reusable codes can all come together at any point. We can easily ride to the grocery store (our VPC), just as we can climb over hills (networks) with no issues."
 
-This is a fun project dedicated to build and monitor network infrasctructures/resources in the cloud using Python/Boto3.
+This is a fun project dedicated to build, experiment and monitor network infrasctructures/resources in the cloud using Python/Boto3.
 I am doing it all using my strong background in computer networking.
 
 Tenets:
