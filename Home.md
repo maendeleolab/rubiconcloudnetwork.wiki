@@ -16,7 +16,7 @@ Tenets:
 
 "Discovery of what can be possible is achieved through experimentation"
 
-"Security is a must, we build the infrastructure to address segmentation and isolation"
+"Security is a must. We build the infrastructure to address segmentation and isolation"
 
 "Visibility is a must, our network infrastructure must be predictable"
 
