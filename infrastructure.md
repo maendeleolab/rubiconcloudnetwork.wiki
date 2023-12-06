@@ -1,4 +1,4 @@
-infrastructure folder is a code package for creating ec2 service resources.<br>
+The infrastructure folder is a code package for creating resources.<br>
 The labs can be deployed in your dev environments to experiment or evaluate a design.<br>
 Cloud engineers can easily replicate infrastructures from a single command.<br>
 
@@ -9,14 +9,6 @@ Note: This is all subject to change. Make sure you always use "git pull" to get 
 ├── __init__.py
 ├── network_resources
 │   ├── __init__.py
-│   ├── __pycache__
-│   │   ├── __init__.cpython-38.pyc
-│   │   ├── account_profiles.cpython-38.pyc
-│   │   ├── internet_gateways_api_calls.cpython-38.pyc
-│   │   ├── route_tables_api_calls.cpython-38.pyc
-│   │   ├── subnets_api_calls.cpython-38.pyc
-│   │   ├── vpc_template.cpython-38.pyc
-│   │   └── vpcs_api_calls.cpython-38.pyc
 │   ├── account_profiles.py
 │   ├── delete_resources.py
 │   ├── elastic_ip_template.py
