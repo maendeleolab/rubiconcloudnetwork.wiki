@@ -10,6 +10,8 @@ Welcome to the rubiconcloudnetwork wiki!
 This is a fun project dedicated to build, experiment and monitor network infrasctructures/resources in the cloud using Python/Boto3.
 I am doing it all using my strong background in computer networking.
 
+Kindly refer to the [README](https://github.com/maendeleolab/rubiconcloudnetwork/blob/main/README.md) file
+
 Tenets:
 
 "Imagination is what makes the world go around!"
