@@ -49,8 +49,6 @@ The files ending with "_api_calls.py" contain the reusable functions to make api
 The ones ending with "_template.py" are used to define the resources. The files ending with "_lab.py" are the scripts
 used to deploy infrastructures depending on the use case.
 
-Below is the eagle eye view of how the lab VPCs will be interconnected.
-
 Available:
 - VPC Peering lab [X]
 
@@ -62,5 +60,7 @@ Coming soon:
 - VPN lab []
 - Client VPN lab []
 - Verified Access lab (Zero trust) []
+
+Below is the eagle eye view of how the lab VPCs will be interconnected.
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
