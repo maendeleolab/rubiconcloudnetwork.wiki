@@ -26,5 +26,5 @@ Tenets:
 
 Usage:
 
-The next pages of this wiki represent the folders structures within the code project.
+Please refer to the labs documented on the next pages.
 
