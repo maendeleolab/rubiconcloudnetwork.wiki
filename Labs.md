@@ -8,9 +8,10 @@ What is being created ?
 The scripts developed for this lab will create the following resources. 
 1. Two VPCs (2 CIDR blocks each, subnets in 2 AZs, public and private route table, internet gateway).
 2. A VPC peering will be established between the VPCs to route traffic for the primary CIDRs.
-3. A NAT gateway in each AZ (Only two AZ).
-4. An instance connect endpoint to permit users to access the instances without a bastion host.
-5. 1 instance will be deployed in each VPC private subnet.
+3. 2 elastic ipv4 addresses in each VPC for the public NAT gateways. 
+4. 2 public NAT gateways in each VPC. 1 in each AZ (Only two AZs used). 
+5. 1 instance connect endpoint for each VPC to permit users to access the instances without a bastion host.
+6. 1 instance in each VPC private subnet.
 
 Disclaimer: NAT, connect endpoints and the instances do cost $. 
 
