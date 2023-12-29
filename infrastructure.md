@@ -7,12 +7,21 @@ Note: This is all subject to change. Make sure you always use "git pull" to get 
 ```
 .
 ├── __init__.py
-├── network_resources
+├── delete_all_labs.py
+├── delete_instances.py
+├── delete_nat_gateways.py
+├── resources
 │   ├── __init__.py
 │   ├── account_profiles.py
 │   ├── delete_resources.py
 │   ├── elastic_ip_template.py
 │   ├── elastic_ips_api_calls.py
+│   ├── endpoint_template.py
+│   ├── endpoints_api_calls.py
+│   ├── iam_api_calls.py
+│   ├── iam_template.py
+│   ├── instance_template.py
+│   ├── instances_api_calls.py
 │   ├── internet_gateways_api_calls.py
 │   ├── nat_gateway_template.py
 │   ├── nat_gateways_api_calls.py
@@ -23,10 +32,16 @@ Note: This is all subject to change. Make sure you always use "git pull" to get 
 │   ├── route_tables_api_calls.py
 │   ├── security_group_template.py
 │   ├── security_groups_api_calls.py
+│   ├── sts_api_calls.py
+│   ├── sts_template.py
 │   ├── subnets_api_calls.py
+│   ├── test.py
+│   ├── visibility.py
+│   ├── vpc_peering_template.py
 │   ├── vpc_peerings_api_calls.py
 │   ├── vpc_template.py
 │   └── vpcs_api_calls.py
+├── scripts.log
 └── vpc_peering_lab.py
 ```
 The account_profiles.py is pretty slick and allows us to the run the scripts using multiple profiles and accounts.
@@ -34,15 +49,18 @@ The files ending with "_api_calls.py" contain the reusable functions to make api
 The ones ending with "_template.py" are used to define the resources. The files ending with "_lab.py" are the scripts
 used to deploy infrastructures depending on the use case.
 
-Use the following commands to try.
-```
-# From rubiconcloudnetwork folder access the
-# infrastructure folder
-cd infrastructure
-# The command deploys the VPC peering lab (Very first lab!)
-python3 vpc_peering_lab.py
-# The command deletes all the resources created
-python3 delete_all_labs.py
-```
+Below is the eagle eye view of how the lab VPCs will be interconnected.
+
+Available:
+- VPC Peering lab [X]
+
+Coming soon:
+- Transit Gateway lab []
+- Network Firewall lab []
+- EKS lab []
+- BGP lab []
+- VPN lab []
+- Client VPN lab []
+- Verified Access lab (Zero trust) []
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
