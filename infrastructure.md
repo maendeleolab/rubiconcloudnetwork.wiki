@@ -50,17 +50,25 @@ The ones ending with "_template.py" are used to define the resources. The files 
 used to deploy infrastructures depending on the use case.
 
 Available:
-- VPC Peering lab [X]
+- Intra region VPC Peering lab [X]
 
-Coming soon:
-- Transit Gateway lab []
-- Network Firewall lab []
+To do list (In any order):
+- Inter region VPC Peering lab []
+- Transit Gateway lab with Multicast []
+- Transit Gateway lab with connect attachments []
+- Transit Gateway lab with peering []
+- Transit Gateway lab with Network Firewall []
+- ELB labs (PrivateLink and Gateway Load balancer)
 - EKS lab []
 - BGP lab []
 - VPN lab []
 - Client VPN lab []
 - Verified Access lab (Zero trust) []
+- S3 Static web site lab []
+- IAM lab []
+- RDS lab []
+- CloudWan lab []
 
-Below is the eagle eye view of how the lab VPCs will be interconnected.
+Below is the eagle eye view of the cloud network dependencies.
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
