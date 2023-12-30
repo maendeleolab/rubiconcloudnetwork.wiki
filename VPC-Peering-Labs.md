@@ -1,5 +1,5 @@
 
-# VPC Peering Lab
+# Intra region
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/vpc_peering_lab.png)
 
@@ -36,3 +36,5 @@ python3 delete_instances.py
 # Deletes the NAT gateways and releases the public ipv4 addresses
 python3 delete_nat_gateways.py
 ```
+
+# Inter region (Coming soon...)
