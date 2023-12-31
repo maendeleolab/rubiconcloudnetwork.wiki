@@ -68,7 +68,11 @@ To do list (In any order):
 - IAM lab []
 - RDS lab []
 - CloudWan lab []
+- Network Performance lab []
+- VPC Traffic Mirroring []
+- Multiple accounts lab []
+- VPC flow logs [] 
 
-Below is the eagle eye view of the cloud network dependencies.
+Below is the eagle eye view of basic network dependencies.
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/building%20blocks.png)
