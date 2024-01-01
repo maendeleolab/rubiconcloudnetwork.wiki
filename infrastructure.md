@@ -72,6 +72,7 @@ To do list (In any order):
 - VPC Traffic Mirroring []
 - Multiple accounts lab []
 - VPC flow logs [] 
+- VPC sharing lab []
 
 Below is the eagle eye view of basic network dependencies.
 
