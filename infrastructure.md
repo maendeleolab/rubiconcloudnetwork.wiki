@@ -73,6 +73,7 @@ To do list (In any order):
 - Multiple accounts lab []
 - VPC flow logs [] 
 - VPC sharing lab []
+- IPV6 lab
 
 Below is the eagle eye view of basic network dependencies.
 
