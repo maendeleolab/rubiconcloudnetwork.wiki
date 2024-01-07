@@ -1,13 +1,14 @@
 Hello world!
 
 
-Welcome to the rubiconcloudnetwork wiki!
+Welcome to the rubiconcloudnetwork wiki!<br>
+"We can easily ride to the grocery store (our VPC), just as we can climb over hills (peer networks) with no issues."<br>
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/rubitank.jpg)
 
-"The 'rubiconclounetwork' project is designed to perform like a Rubicon. The modular networks we are building with reusable codes can all come together at any point. We can easily ride to the grocery store (our VPC), just as we can climb over hills (peer networks) with no issues."
+The 'rubiconclounetwork' project is a package of modular network functions for IaC. They are reusable codes and can easily be integrated with any other IaC tool. 
 
-This is a fun project dedicated to build, experiment and monitor network infrasctructures/resources in the cloud using Python/Boto3.
+This is a fun project to experiment building, managing, securing and monitoring network infrasctructures/resources in the cloud using Python/Boto3.
 The labs are designed to host all types of applications. 
 
 Kindly refer to the [README](https://github.com/maendeleolab/rubiconcloudnetwork/blob/main/README.md) page.
