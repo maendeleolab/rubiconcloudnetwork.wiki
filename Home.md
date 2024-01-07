@@ -6,7 +6,7 @@ Welcome to the rubiconcloudnetwork wiki!<br>
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/rubitank.jpg)
 
-The 'rubiconclounetwork' project is a package of modular network functions for IaC. They are reusable codes and can easily be integrated with any other IaC tool. 
+The 'rubiconclounetwork' project is a package of modular network functions for IaC. They are reusable codes and can easily be integrated with other IaC tools. 
 
 This is a fun project to experiment building, managing, securing and monitoring network infrasctructures/resources in the cloud using Python/Boto3.
 The labs are designed to host all types of applications. 
