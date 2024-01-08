@@ -27,5 +27,5 @@ Tenets:
 
 Usage:
 
-Please refer to the labs documented on the next pages.
+Please refer to the [introduction](https://youtu.be/La1zNk26iCk?si=omgyROFUWivAgJN8) tutorial on youtube.
 
