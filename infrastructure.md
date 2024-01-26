@@ -51,6 +51,7 @@ used to deploy infrastructures depending on the use case.
 
 Available:
 - Intra region VPC Peering lab [X]
+- VPC flow logs [X]
 
 To do list (In any order):
 - Inter region VPC Peering lab []
@@ -70,8 +71,7 @@ To do list (In any order):
 - CloudWan lab []
 - Network Performance lab []
 - VPC Traffic Mirroring []
-- Multiple accounts lab []
-- VPC flow logs [] 
+- Multiple accounts lab [] 
 - VPC sharing lab []
 - IPV6 lab
 
