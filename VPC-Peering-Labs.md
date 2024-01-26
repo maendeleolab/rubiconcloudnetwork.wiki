@@ -36,5 +36,3 @@ python3 delete_instances.py
 # Deletes the NAT gateways and releases the public ipv4 addresses
 python3 delete_nat_gateways.py
 ```
-
-# Inter region (Coming soon...)
