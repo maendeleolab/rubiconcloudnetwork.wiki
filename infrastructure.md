@@ -61,7 +61,6 @@ To do list (In any order):
 - Transit Gateway lab with connect attachments []
 - Transit Gateway lab with peering []
 - Transit Gateway lab with Network Firewall []
-- ELB labs (PrivateLink and Gateway Load balancer)
 - EKS lab []
 - BGP lab []
 - VPN lab []
