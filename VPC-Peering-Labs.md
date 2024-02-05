@@ -3,7 +3,7 @@
 
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/vpc_peering_lab.png)
 
-**What is being created ?**
+> What is being created ?
 
 The scripts developed for this lab will create the following resources. 
 1. Two VPCs (2 CIDR blocks each, subnets in 2 AZs, public, private route tables and internet gateway).
@@ -13,7 +13,7 @@ The scripts developed for this lab will create the following resources.
 5. 1 instance connect endpoint for each VPC to permit users to access the instances without a bastion host.
 6. 1 instance in each VPC private subnet.
 
-**Note:** NAT, connect endpoints and the instances do cost $. Remember to use the delete scripts after testing. 
+> Note: NAT, connect endpoints and the instances do cost $. Remember to use the delete scripts after testing. 
 
 Use the following commands to try. Kindly pay close attention to the comments #
 ```
