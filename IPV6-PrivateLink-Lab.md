@@ -18,7 +18,7 @@ The following resources will be created.
 5. 1 instance connect endpoint inside the private subnet for each VPC to permit users to access the instances without a bastion host.
 
 **Note:** 
-The following resources are optional. Please refer to this page for the scripts.<br>
+The following resources are optional. Please refer to this [page](https://github.com/maendeleolab/rubiconcloudnetwork/wiki/VPC-Peering-Labs) for the scripts.<br>
 NAT Gateways<br>
 Flow logs<br>
 
