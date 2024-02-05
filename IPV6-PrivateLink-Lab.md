@@ -18,14 +18,16 @@ The following resources will be created.
 5. 1 instance connect endpoint inside the private subnet for each VPC to permit users to access the instances without a bastion host.
 
 **Note:** 
-The following resources are optional. Please refer to this page for the scripts.
-NAT Gateways
-Flow logs
+The following resources are optional. Please refer to this page for the scripts.<br>
+NAT Gateways<br>
+Flow logs<br>
 
 Use the following commands.
+
 ```
 # Create vpc, ipv6 subnets, nlb, target group, vpc peering, connect endpoints and instances resources.
 ./vpcs.py && ./ipv6_subnets.py && ./elb_lab.py && ./vpc_peering_lab.py && ./connect_endpoints.py && ./instances.py
+
 # Note: This is a working progress. Run the following scripts again. I need to code to check the state of the NLB
 # when it is being created. The script needs to wait for the resources to be ready. The same applies to vpc peering
 ./elb_lab.py && ./vpc_peering_lab.py
