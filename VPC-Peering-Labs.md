@@ -21,18 +21,21 @@ Use the following commands to try. Kindly pay close attention to the comments #
 # infrastructure folder
 cd infrastructure
 
-# The command deploys the VPC peering lab (Very first lab!)
-python3 vpc_peering_lab.py
+# The scripts below deploy the VPC peering lab (Very first lab!)
+./vpcs.py && ./vpc_peering_lab.py
 
-# The command deletes all the resources created
-# Note: You will have to run the command twice or more until
+# If you want to deploy vpc flow logs and nat gateways.
+./flowlogs.py && ./nat_gateways.py
+
+# Run the scripts below to the resources.
+# The delete_instances scripts deletes all instances,
+# including connect endpoints.
+./delete_instances.py
+
+# Note: You will have to run the script below twice or more until
 # all resources are deleted.
-python3 delete_all_labs.py
-
-# If you just want to delete the resources that cost $, run the commands below
-# Deletes the intances
-python3 delete_instances.py
+./delete_all_labs.py
 
 # Deletes the NAT gateways and releases the public ipv4 addresses
-python3 delete_nat_gateways.py
+./delete_nat_gateways.py
 ```
