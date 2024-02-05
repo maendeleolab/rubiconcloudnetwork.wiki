@@ -2,7 +2,7 @@
 ![](https://github.com/maendeleolab/maendeleolab/blob/main/images/ipv6_privatelink.png)
 
 
-**What is being created ?**
+> What is being created ?
 
 We are deploying resources to experiment with IPV6 access to a service using AWS privatelink. 
 The scenario is, an ipv6 host (src) in a vpc named "boto3_vpc3" hosted in us-west-2 will have access to a service name "rubiconcloud service" in us-east1.
@@ -17,7 +17,7 @@ The following resources will be created.
 5. 1 private instance in each VPC.
 5. 1 instance connect endpoint inside the private subnet for each VPC to permit users to access the instances without a bastion host.
 
-**Note:** 
+> Note:
 The following resources are optional. Please refer to this [page](https://github.com/maendeleolab/rubiconcloudnetwork/wiki/VPC-Peering-Labs) for the scripts.<br>
 NAT Gateways<br>
 Flow logs<br>
@@ -31,5 +31,8 @@ Use the following commands.
 # Note: This is a working progress. Run the following scripts again. I need to code to check the state of the NLB
 # when it is being created. The script needs to wait for the resources to be ready. The same applies to vpc peering
 ./elb_lab.py && ./vpc_peering_lab.py
+
+# After testing the lab, use the scripts below to delete the resources that cost you money.
+./delete_instances.py && ./connect_endpoints.py
 ```
 
