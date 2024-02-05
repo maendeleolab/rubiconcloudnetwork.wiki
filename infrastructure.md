@@ -1,5 +1,5 @@
 The infrastructure folder is a code package for creating resources.<br>
-The labs can be deployed in your dev environments to experiment or evaluate a design.<br>
+The labs can be deployed in your dev environments to experiment or evaluate a service.<br>
 Cloud engineers can easily replicate infrastructures from a single command.<br>
 
 
