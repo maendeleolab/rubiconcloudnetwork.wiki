@@ -41,20 +41,22 @@ Note: This is all subject to change. Make sure you always use "git pull" to get 
 │   ├── vpc_peerings_api_calls.py
 │   ├── vpc_template.py
 │   └── vpcs_api_calls.py
+|   |__ ......{truncated}..........
 ├── scripts.log
 └── vpc_peering_lab.py
+|__ ......{truncated}..........
 ```
-The account_profiles.py is pretty slick and allows us to the run the scripts using multiple profiles and accounts.
-The files ending with "_api_calls.py" contain the reusable functions to make api calls specific to the resources.
-The ones ending with "_template.py" are used to define the resources. The files ending with "_lab.py" are the scripts
-used to deploy infrastructures depending on the use case.
+The account_profiles.py is pretty slick and allows us to the run the scripts using multiple profiles and accounts.<br>
+The files ending with "_api_calls.py" contain the reusable functions to make api calls specific to the resources.<br>
+The ones ending with "_template.py" are used to define the resources. The scripts are located inside the infrastructure<br>
+folder to deploy and delete networks depending on the use case.
 
 Available:
-- Intra region VPC Peering lab [X]
-- VPC flow logs [X]
+- Intra region VPC Peering lab [X] - Week 3, 2024
+- VPC flow logs [X] - Week 4, 2024
+- IPV6 PrivateLink Lab [X] - Week  6, 2024
 
 To do list (In any order):
-- Inter region VPC Peering lab []
 - Transit Gateway lab with Multicast []
 - Transit Gateway lab with connect attachments []
 - Transit Gateway lab with peering []
@@ -73,7 +75,7 @@ To do list (In any order):
 - VPC Traffic Mirroring []
 - Multiple accounts lab [] 
 - VPC sharing lab []
-- IPV6 lab
+- IPV6 Egress Only Internet Gateway []
 
 Below is the eagle eye view of basic network dependencies.
 
