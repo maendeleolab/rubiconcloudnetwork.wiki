@@ -33,6 +33,6 @@ Use the following commands.
 ./elb_lab.py && ./vpc_peering_lab.py
 
 # After testing the lab, use the scripts below to delete the resources that cost you money.
-./delete_instances.py && ./connect_endpoints.py && ./delete_elb.py
+./delete_instances.py && ./delete_elb.py
 ```
 
