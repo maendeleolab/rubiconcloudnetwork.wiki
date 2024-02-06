@@ -36,3 +36,4 @@ Use the following commands. If you don't have the project yet, you can clone it 
 ./delete_instances.py && ./delete_elb.py
 ```
 
+Please refer to the [youtube tutorial](https://youtu.be/fTmP7ZfNuAU) for guidance.
