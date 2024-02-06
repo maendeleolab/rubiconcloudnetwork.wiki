@@ -22,7 +22,7 @@ The following resources are optional. Please refer to this [page](https://github
 NAT Gateways<br>
 Flow logs<br>
 
-Use the following commands.
+Use the following commands. If you don't have the project yet, you can clone it at this [location](https://github.com/maendeleolab/rubiconcloudnetwork).
 
 ```
 # Create vpc, ipv6 subnets, nlb, target group, vpc peering, connect endpoints and instances resources.
